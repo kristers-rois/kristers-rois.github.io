@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffdf50; /* paradas tikai kamer bilde neieladejas */
+    background-image: url(koks.png);
+    color: #ffffff;
+    font-family: 'Arial', sans-serif; 
+}
+
+.vizitkarte-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+    max-width: 1200px;
+    box-sizing: border-box;
+    width: min(1000px, 100%);
+    margin: 0;
+    border: 1px solid #ffffff;
+    border-radius: 16px;
+    padding: 28px;
+    background-color: rgba(0, 0, 0, 0.13);
+}
+
+.pfp {
+    max-width: 45%;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.vizitkarte {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.vizitkarte h1 {
+  font-family: "Playwrite IE", cursive; /* fonts tiek ieguts no google fonts index.html */
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.vizitkarte p {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.vizitkarte a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.vizitkarte a:hover {
+    text-decoration: underline;
+    color: #efefef;
+}
